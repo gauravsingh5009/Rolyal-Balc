@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royalbalc</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Google Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+    <div class="wrap-1 sticky-top">
+       <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-2 col-md-2 col-4 order-1 order-md-0">
+                    <a class="logo" href="index.html">
+                        <img src="assets/img/logo.webp" alt="Royalbalc Perfume Brand Logo" width="540" height="540">
+                    </a>
+                </div>
+                <div class="col-lg-8 col-md-8 col-4 order-0 order-md-1">
+                    <div class="btnmob d-md-none">
+                        <button class="btn" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal"><span></span><span></span><span></span></button>
+                    </div>
+                    <nav class="d-none d-md-block">
+                        <ul class="d-flex align-items-center justify-content-center">
+                            <li><a href="index.html">Home</a></li>
+                            <li>
+                                <a href="#" class="shop">Shop <i class="bi bi-chevron-down bolder"></i></a>
+                                <div class="dropdown">
+                                    <ul>
+                                        <li><h3 class="m-0">Collections</h3></li>
+                                        <li>
+                                            <a href="men.html">
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="man">
+                                                        <i class="bi bi-person fs-2"></i>
+                                                    </div> 
+                                                    <div class="bind">
+                                                        <h5 class="mb-0">Men</h5>
+                                                        <p class="mb-0">Fragrances for him</p>
+                                                    </div>
+                                                    <div>
+                                                        <i class="bi bi-chevron-right right"></i>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="women">
+                                            <a href="women.html">
+                                                <div class="d-flex justify-content-between align-items-center py-3">
+                                                    <div class="man">
+                                                        <i class="bi bi-person fs-2"></i>
+                                                    </div> 
+                                                    <div class="bind">
+                                                        <h5 class="mb-0">Women</h5>
+                                                        <p class="mb-0">Fragrances for her</p>
+                                                    </div>
+                                                    <div>
+                                                        <i class="bi bi-chevron-right right"></i>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="mt-3 View">
+                                            <a href="all-collection.html">View All Collections <i class="bi bi-chevron-right"></i></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-2 col-md-2 col-4 order-2 order-md-2">
+                    <div class="cart text-md-start text-end">
+                        <button type="button" class="btn">
+                            <img src="./assets/img/shopping-cart.png" alt="cart" width="20" height="20">
+                        </button>
+                    </div>
+                </div>
+            </div>
+       </div>
+    </div>
+    <main>
+        <section class="wrap-16">
+            <div class="container-fluid">
+                <div class="mb-4">
+                    <h2 class="common-heading mb-0">Discover Fragrances</h2>
+                    <p class="text-para">Find your perfect scent from our curated collections</p>
+                </div>
+                <div>
+                    <h3 class="upper-sub-heading">Collections</h3>
+                    <div class="row">
+                        <div class="col-12">
+                            <ul class="d-flex flex-row flex-wrap justify-content-between gap-2">
+                                <li>
+                                    <a href="./all-collection.html">
+                                        <div class="d-flex justify-content-between align-items-center multi-btn">
+                                            <div class="icon">
+                                                <span>🎯</span>
+                                            </div> 
+                                            <div class="bind">
+                                                <h5 class="mb-0">All Collections</h5>
+                                                <p class="mb-0 small-text">View all</p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="sensualWoods.html">
+                                        <div class="d-flex justify-content-between align-items-center multi-btn">
+                                            <div class="icon">
+                                                <span>🌲</span>
+                                            </div> 
+                                            <div class="bind">
+                                                <h5 class="mb-0">Warm & Sensual Woods</h5>
+                                                <p class="mb-0 small-text">Deep & woody</p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="freshEveryday.html">
+                                        <div class="d-flex justify-content-between align-items-center multi-btn">
+                                            <div class="icon">
+                                                <span>🌿</span>
+                                            </div> 
+                                            <div class="bind">
+                                                <h5 class="mb-0">Fresh & Everyday</h5>
+                                                <p class="mb-0 small-text">Light & clean</p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="elegantAllure.html">
+                                        <div class="d-flex justify-content-between align-items-center multi-btn">
+                                            <div class="icon">
+                                                <span>✨</span>
+                                            </div> 
+                                            <div class="bind">
+                                                <h5 class="mb-0">Elegant Allure</h5>
+                                                <p class="mb-0 small-text">Sophisticated</p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="signaturePower.html">
+                                        <div class="d-flex justify-content-between align-items-center multi-btn">
+                                            <div class="icon">
+                                                <span>💎</span>
+                                            </div> 
+                                            <div class="bind">
+                                                <h5 class="mb-0">Signature Power Scents</h5>
+                                                <p class="mb-0 small-text">Bold & confident</p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="men.html" class="active-btn men">
+                                        <div class="d-flex justify-content-between align-items-center multi-btn">
+                                            <div class="icon">
+                                                <span>
+                                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                                                </span>
+                                            </div> 
+                                            <div class="bind">
+                                                <h5 class="mb-0">Men</h5>
+                                                <p class="mb-0 small-text">For him</p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="women.html">
+                                        <div class="d-flex justify-content-between align-items-center multi-btn">
+                                            <div class="icon">
+                                                <span>
+                                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                                                </span>
+                                            </div> 
+                                            <div class="bind">
+                                                <h5 class="mb-0">Women</h5>
+                                                <p class="mb-0 small-text">For her</p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="wrap-18">
+            <div class="container-fluid">
+                <div class="collection-box">
+                    <div class="collection-icon">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        <span class="px-1">Collection</span>
+                    </div>
+                    <h1 class="main-heading my-3">Men</h1>
+                    <p class="text-para">Discover our exquisite men collection of premium fragrances</p>
+                </div>
+            </div>
+        </section>
+        <section class="wrap-17">
+            <div class="container-fluid">
+                <div class="row align-items-center">
+                    <div class="col-md-12">
+                        <h2 class="common-heading mb-0">Men Collection</h2>
+                        <p class="text-para mid">10 carefully curated fragrances</p>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB20.jpg" alt="RB-20" class="img-fluid"> 
+                                    <div class="circle big green"></div>
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-20 inspired by Gentlemen by Givenchy</h3>
+                                <p class="price mb-1">$25.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB19.jpg" alt="RB-19" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-19 inspired by Myself by YSL</h3>
+                                <p class="price mb-1">$30.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB17.jpg" alt="RB-17" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-17 inspired by Tom Ford Tobacco Vanilla</h3>
+                                <p class="price mb-1">$45.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB15.jpg" alt="RB-15" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-15 inspired by Tom Ford F Fabulous</h3>
+                                <p class="price mb-1">$50.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB13.jpg" alt="RB13" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-13 inspired by Oud Wood</h3>
+                                <p class="price mb-1">$45.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB11.jpg" alt="RB11" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-11 inspired by Baccarat Rouge 540</h3>
+                                <p class="price mb-1">$45.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB10.jpg" alt="RB10" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-10 is inspired by White Oud</h3>
+                                <p class="price mb-1">$25.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB5.jpg" alt="RB-5" class="img-fluid"> 
+                                    <div class="circle big green"></div>
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-5 is inspired by Tom Ford Tuscan Leather</h3>
+                                <p class="price mb-1">$30.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB4.jpg" alt="RB-4" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-4 is inspired by Chloé Ombré Nomade</h3>
+                                <p class="price mb-1">$40.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green outofstock"></div>
+                                        <p class="text-para small extra-small  m-0 ms-2">OUT OF STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="perfume-card">
+                            <a href="#">
+                                <div>
+                                    <img src="./assets/img/RB3.jpg" alt="RB-3" class="img-fluid">
+                                    <div class="circle big green"></div> 
+                                </div>
+                                <h3 class="upper-sub-heading my-3">RB-3 is inspired by Creed Aventus</h3>
+                                <p class="price mb-1">$30.00</p>
+                                <div class="d-flex align-items-center  justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="circle green"></div>
+                                        <p class="text-para small extra-small m-0 ms-2">IN STOCK</p>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right right"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="wrap-19">
+            <div class="container-fluid">
+                <div class="bottom-collection">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-6 col-md-8">
+                            <h3 class="common-heading">Can't Find What You're Looking For?</h3>
+                            <p class="text-para mt-3 mb-4">Explore our other fragrance collections or contact our fragrance experts for personalized recommendations tailored to your preferences.</p>
+                            <div class="btn-collection">
+                                <a href="all-collection.html" class="btns bg-warning">Browse All Collections</a>
+                                <a href="contact.html" class="btns">Contact Experts</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="wrap-7">
+        <div class="container-fluid">
+            <div class="row gy-3">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 Royal Balc Perfume. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end text-center">
+                    <div>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen-sm-down">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="exampleModalLabel">Menu</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <nav>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li>
+                                <a class="shop d-flex align-items-center justify-content-between" data-bs-toggle="collapse" href="#shopMenu" role="button" aria-expanded="false" aria-controls="shopMenu">
+                                    <div>Shop</div>
+                                    <i class="bi bi-chevron-right"></i>
+                                </a>
+                                <div class="collapse dropdown" id="shopMenu">
+                                    <ul>
+                                        <li>
+                                            <a href="men.html">
+                                                <div class="man d-flex align-items-center">
+                                                    <i class="bi bi-person fs-2"></i>
+                                                    <h5 class="mb-0 ms-3">Men</h5>                                                        
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="py-0 mb-0">
+                                            <a href="women.html">
+                                                <div class="man d-flex align-items-center">
+                                                    <i class="bi bi-person fs-2"></i>
+                                                    <h5 class="mb-0 ms-3">Women</h5>                                                        
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="modal-footer text-center">
+                    <a  href="contact.html" class="w-100"><i class="bi bi-envelope me-2"></i> Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <!-- Swiper.js JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/jsFile/common.js"></script>
+</body>
+</html>
